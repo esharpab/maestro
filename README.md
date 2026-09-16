@@ -1,26 +1,28 @@
-# Maestro
+# Assert
 
-**Maestro** is a self-hosted test-automation platform — you run it on your own machines with Docker.
-This is the public home for its **documentation and downloads**. (The product source lives in a
+**Assert** is a self-hosted hardware test-automation platform — you run it on your own machines with
+Docker. This is the public home for its **documentation and downloads**. (The product source lives in a
 private repository; only the container images and these docs are public.)
 
-- 📖 **Setup guide:** <https://esharpab.github.io/maestro/>
-- 📦 **Downloads:** see the [Releases](../../releases) — `Maestro-Server` and `Maestro-Station`.
-- 🐳 **Container images:** `ghcr.io/esharpab/testdevelopment-tat/*` (public).
+- 📖 **Setup guide:** <https://esharpab.github.io/assert-docs/>
+- 📦 **Downloads:** see the [Releases](../../releases) — `Assert-Server` and `Assert-Station`.
+- 🐳 **Container images:** `ghcr.io/esharpab/assert/*` (the station) and
+  `ghcr.io/esharpab/testdevelopment-tat/*` (the server). Private; E# issues the pull credential.
 
 ## What you get
-- A **Server** (database, Dashboard, license) and a **Station** (the test client). Run both on one
-  machine for a trial, or split them across machines.
+- A **Server** (Orchestra, the Dashboard, the database and the licence) and a **Station** (the test
+  client, which keeps nothing locally — every result and every setting lives on the Server). Run both
+  on one machine for a trial, or one Server and any number of Stations.
 - Runs on **Windows** (Docker Desktop) or **Linux** (Docker Engine) — plain `docker compose`.
-- Works **air-gapped** (offline license, local packages, offline image bundles).
+- Works **air-gapped** (offline licence, local packages, offline image bundles).
 
 ## Quick start
 1. Install Docker.
-2. Download **Maestro-Server**, run `Start-Maestro-Server`, activate your license.
-3. Download **Maestro-Station**, run `Start-Maestro-Station`, run a test.
+2. Download **Assert-Server**, run `Start-Assert-Server`, activate your licence.
+3. Download **Assert-Station**, run `Start-Assert-Station -OrchestraUrl http://<server>:8080`, run a test.
 
-Full instructions: **[the setup guide](https://esharpab.github.io/maestro/)**.
+Full instructions: **[the setup guide](https://esharpab.github.io/assert-docs/)**.
 
 ---
 
-*Evaluating, or need a license? **sales@esharp.se**.*
+*Evaluating, or need a licence? **sales@esharp.se**.*
